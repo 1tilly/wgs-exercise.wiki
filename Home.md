@@ -25,3 +25,7 @@ With `python main.py --summary FILE` the tool creates a small statistic summary 
 By running `python main.py --files FILE1 FILE2` one makes a full comparison between the statistics of those files. This may take a while, due to creation of population subsets of FILE1 (which should be the 1000genomes file) and intersections between FILE1 and FILE2.  
 
 Created statistics are stored in `bcftools-output/`, subsets in the `data/` and intersections in `data/isec_$POP`directories. Generated plots will be saved as png files. 
+
+# Sidenotes
+
+In the commands_used.txt you can find most of the commands which have been used/tested for creating this wrapper. 
