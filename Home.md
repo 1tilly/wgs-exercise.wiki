@@ -8,7 +8,7 @@ wgs-exercise is a python tool, which wraps around the bcf-tools and allows one t
 The entrypoint of the tool is the main.py. It holds a small command line interface and allows one to use some of the predefined workflows. 
 
 ## Prerequisites
-For running and using the wgs-exercise tool, you need the matplotlib and numpy as python libraries and the bcf-tools(version 1.4)[0] as well as the vcf-tools[1]. Mainly the bcf-tools are used for generating statistics which are later parsed and partly plotted. The vcf-tools provide the tools for creating the subset of the 1000genomes-vcf files.
+For running and using the wgs-exercise tool, you need matplotlib and numpy as python libraries and the bcf-tools(version 1.4)[0] as well as the vcf-tools[1]. Mainly the bcf-tools are used for generating statistics which are later parsed and partly plotted. The vcf-tools provide the tools for creating the subset of the 1000genomes-vcf files.
 
 
 [0] https://github.com/samtools/bcftools
